@@ -1,0 +1,3 @@
+dat-fim-valid Nov: 06/05/2026
+val-icms: 98765,00
+val-icms-nt: 0,00

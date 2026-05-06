@@ -1,0 +1,3 @@
+dat-fim-valid Nov: 01/09/2003
+val-icms: 12345,00
+val-icms-nt: 0,00
